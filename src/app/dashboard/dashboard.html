@@ -1,0 +1,77 @@
+<div class="admin-bg">
+  <div class="admin-wrapper">
+    <h3>User Management</h3>
+
+    <div class="card p-3 mt-3">
+      <h5>Create User</h5>
+
+      <input
+        class="form-control mt-2"
+        placeholder="Email"
+        [(ngModel)]="newUser.email"
+      />
+      <input
+        class="form-control mt-2"
+        placeholder="Password"
+        [(ngModel)]="newUser.password"
+      />
+
+      <select class="form-control mt-2" [(ngModel)]="newUser.role">
+        <option value="user">User</option>
+        <option value="admin">Admin</option>
+      </select>
+
+      <button class="btn btn-success mt-3" (click)="createUser()">
+        Save User
+      </button>
+    </div>
+
+    <h5 class="mt-4">User List</h5>
+
+    <table class="table table-bordered mt-2">
+      <tr>
+        <th>Email</th>
+        <th>Role</th>
+        <th>Action</th>
+      </tr>
+
+      <tr *ngFor="let u of users; let i = index">
+        <td>{{ u.email }}</td>
+        <td>{{ u.role }}</td>
+        <td>
+          <button class="btn btn-danger btn-sm" (click)="deleteUser(i)">
+            Delete
+          </button>
+        </td>
+      </tr>
+    </table>
+
+    <button class="btn btn-secondary mb-3" routerLink="/attendance">
+      Go to Attendance Page
+    </button>
+
+    <h5 class="mt-5">Attendance Records (All Users)</h5>
+
+    <table class="table table-bordered mt-2">
+      <tr>
+        <th>User</th>
+        <th>Login</th>
+        <th>Logout</th>
+        <th>Lat</th>
+        <th>Lng</th>
+      </tr>
+
+      <tr *ngFor="let a of attendance">
+        <td>{{ a.email }}</td>
+        <td>{{ a.login }}</td>
+        <td>{{ a.logout || '-' }}</td>
+        <td>{{ a.lat }}</td>
+        <td>{{ a.lng }}</td>
+      </tr>
+    </table>
+
+    <button class="btn btn-secondary mb-3" routerLink="/login">
+      Back to Login Page
+    </button>
+  </div>
+</div>

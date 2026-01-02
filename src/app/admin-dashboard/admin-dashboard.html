@@ -1,0 +1,66 @@
+<div class="dashboard-bg">
+  <div class="dashboard-wrapper">
+    <h3>Admin Panel — User Management</h3>
+
+    <button class="back-btn" routerLink="/login">Back to Login Page</button>
+
+    <div class="card p-3 mt-3">
+      <h5>Create User</h5>
+
+      <input
+        class="form-control mt-2"
+        placeholder="Email"
+        [(ngModel)]="newUser.email"
+      />
+      <input
+        class="form-control mt-2"
+        placeholder="Password"
+        [(ngModel)]="newUser.password"
+      />
+
+      <div class="select-wrapper mt-2">
+        <select [(ngModel)]="newUser.role">
+          <option value="user">User</option>
+        </select>
+      </div>
+
+      <button class="btn btn-success mt-3" (click)="createUser()">
+        Save User
+      </button>
+    </div>
+
+    <h5 class="mt-4">Users</h5>
+
+    <table class="table table-bordered mt-2">
+      <tr>
+        <th>Email</th>
+        <th>Role</th>
+      </tr>
+
+      <tr *ngFor="let u of users">
+        <td>{{u.email}}</td>
+        <td>{{u.role}}</td>
+      </tr>
+    </table>
+
+    <h5 class="mt-4">Attendance Records</h5>
+
+    <table class="table table-bordered mt-2">
+      <tr>
+        <th>User</th>
+        <th>Login</th>
+        <th>Logout</th>
+        <th>Lat</th>
+        <th>Lng</th>
+      </tr>
+
+      <tr *ngFor="let a of attendance">
+        <td>{{a.email}}</td>
+        <td>{{a.login}}</td>
+        <td>{{a.logout || '-'}}</td>
+        <td>{{a.lat}}</td>
+        <td>{{a.lng}}</td>
+      </tr>
+    </table>
+  </div>
+</div>

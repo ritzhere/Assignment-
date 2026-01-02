@@ -1,0 +1,33 @@
+<div class="attendance-bg">
+  <div class="attendance-wrapper">
+    <h3>Attendance Punch</h3>
+
+    <button class="btn btn-primary mt-2" (click)="punchIn()">Punch In</button>
+
+    <button class="btn btn-danger mt-2 ms-2" (click)="punchOut()">
+      Punch Out
+    </button>
+
+    <h5 class="mt-4">My Attendance Records</h5>
+
+    <table class="table table-bordered mt-2">
+      <tr>
+        <th>Login Time</th>
+        <th>Logout Time</th>
+        <th>Latitude</th>
+        <th>Longitude</th>
+      </tr>
+
+      <tr *ngFor="let a of myAttendance">
+        <td>{{a.login}}</td>
+        <td>{{a.logout || '-'}}</td>
+        <td>{{a.lat}}</td>
+        <td>{{a.lng}}</td>
+      </tr>
+    </table>
+
+    <button class="btn btn-secondary mb-3" routerLink="/login">
+      Back to Login Page
+    </button>
+  </div>
+</div>

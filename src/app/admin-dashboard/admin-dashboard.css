@@ -1,0 +1,165 @@
+/* ===== Background same as login ===== */
+.dashboard-bg {
+  min-height: 97vh;
+  background: radial-gradient(
+    circle at 25% 25%,
+    #1fb6a6,
+    #0c867d 50%,
+    #03544b 90%
+  );
+  display: flex;
+  justify-content: center;
+  padding-top: 30px;
+  padding-bottom: 30px;
+}
+
+/* ===== Main teal panel ===== */
+.dashboard-wrapper {
+  width: 900px;
+  background: #0fa7a0;
+  border-radius: 26px;
+  padding: 26px 26px 32px;
+  box-shadow: 0 22px 42px rgba(0, 0, 0, 0.34);
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  color: #ffffff;
+}
+
+/* ===== Header text ===== */
+.dashboard-wrapper h3 {
+  text-align: center;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+/* ===== Back button (same style family as login) ===== */
+.back-btn {
+  border-radius: 33px;
+  padding: 8px 18px;
+  background: #eef3ff;
+  color: #000;
+  border: 1px solid #000;
+  font-weight: 700;
+  box-shadow: inset 0 1px 4px rgba(0, 0, 0, 0.18);
+  cursor: pointer;
+  margin-bottom: 20px;
+}
+
+/* ===== Inner card ===== */
+.card {
+  background: rgba(255, 255, 255, 0.12);
+  border-radius: 22px;
+  padding: 18px 18px 20px;
+  border: 1px solid #000;
+  box-shadow: inset 0 1px 4px rgba(0, 0, 0, 0.18);
+}
+
+/* ===== Section titles ===== */
+.card h5,
+h5 {
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+/* ===== Inputs — pill style matching login ===== */
+input {
+  width: 100%;
+  height: 40px;
+  border-radius: 33px;
+  margin-top: 10px;
+  font-size: 14px;
+
+  background: #eef3ff;
+  border: 1px solid #000;
+  box-shadow: inset 0 1px 4px rgba(0, 0, 0, 0.18);
+
+  box-sizing: border-box;
+  padding-left: 16px;
+  padding-right: 10px;
+}
+
+input:focus {
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.35),
+    inset 0 1px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* ===== Custom Select (black dropdown override) ===== */
+.select-wrapper {
+  width: 100%;
+  height: 40px;
+  border-radius: 33px;
+  border: 1px solid #000;
+  background: #eef3ff;
+  box-shadow: inset 0 1px 4px rgba(0, 0, 0, 0.18);
+  display: flex;
+  align-items: center;
+  padding: 0 10px;
+  box-sizing: border-box;
+  margin-top: 10px;
+}
+
+.select-wrapper select {
+  width: 100%;
+  height: 100%;
+  border-radius: 33px;
+  border: none;
+  background: transparent;
+  color: #000;
+  font-size: 14px;
+  padding-left: 6px;
+  cursor: pointer;
+  outline: none;
+
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+}
+
+/* 🔹 Force dropdown popup theme */
+select option {
+  background: #000 !important; /* black dropdown */
+  color: #fff !important;
+}
+
+select option:hover,
+select option:checked {
+  background: #111 !important;
+  color: #fff !important;
+}
+
+/* ===== Save button — consistent with theme ===== */
+.btn-success {
+  margin-top: 12px;
+  width: 100%;
+  height: 32px;
+  border-radius: 33px;
+  background: #ffffff;
+  color: #000;
+  font-weight: 800;
+  border: 1px solid #000;
+  box-shadow: inset 0 1px 4px rgba(0, 0, 0, 0.18);
+  cursor: pointer;
+}
+
+/* ===== Tables styled to match theme ===== */
+table {
+  width: 100%;
+  border-radius: 18px;
+  overflow: hidden;
+  border: 1px solid rgba(0, 0, 0, 0.45);
+  box-shadow: inset 0 1px 4px rgba(0, 0, 0, 0.18);
+  background: rgba(255, 255, 255, 0.12);
+}
+
+th {
+  background: rgba(255, 255, 255, 0.18);
+  padding: 10px;
+  font-weight: 600;
+  color: #fff;
+}
+
+td {
+  padding: 8px 10px;
+  color: #fff;
+  border-top: 1px solid rgba(255, 255, 255, 0.18);
+}

@@ -1,0 +1,19 @@
+<div class="login-bg">
+  <div class="login-card">
+    <div class="login-icon">👤</div>
+
+    <h3 class="login-title">Login</h3>
+
+    <div class="login-input">
+      <span>🔍</span>
+      <input placeholder="User Name / ID" [(ngModel)]="email" />
+    </div>
+
+    <div class="login-input">
+      <span>🔒</span>
+      <input type="password" placeholder="Password" [(ngModel)]="password" />
+    </div>
+
+    <button class="login-btn" (click)="login()">LOGIN</button>
+  </div>
+</div>
